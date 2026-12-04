@@ -1,0 +1,6 @@
+data/*.db
+data/*.db-*
+data/first-password.txt
+router.php
+uploads/*
+!uploads/.htaccess

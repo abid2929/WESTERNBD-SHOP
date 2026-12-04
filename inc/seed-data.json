@@ -1,0 +1,2212 @@
+{
+"cats": [
+{
+"slug": "hoodie",
+"name": "Hoodie",
+"bn": "হুডি",
+"parent": "",
+"img": "assets/img/wb/hoodie-1601063476271-a159c71ab0b3.webp",
+"cover": "assets/img/wb/hoodie-1564557287817-3785e38ec1f5.webp",
+"sort": 1
+},
+{
+"slug": "premium-hoodie",
+"name": "Premium Hoodie",
+"bn": "প্রিমিয়াম হুডি",
+"parent": "hoodie",
+"img": "assets/img/wb/hoodie-1656339504243-2df4c5ebf1c0.webp",
+"sort": 1
+},
+{
+"slug": "zip-hoodie",
+"name": "Zip Hoodie",
+"bn": "জিপ হুডি",
+"parent": "hoodie",
+"img": "assets/img/wb/hoodie-1564858775545-e2d21c3ceee0.webp",
+"sort": 2
+},
+{
+"slug": "oversized-hoodie",
+"name": "Oversized & Print",
+"bn": "ওভারসাইজড ও প্রিন্ট",
+"parent": "hoodie",
+"img": "assets/img/wb/hoodie-1579572331145-5e53b299c64e.webp",
+"sort": 3
+},
+{
+"slug": "sweatshirt",
+"name": "Sweatshirt",
+"bn": "সোয়েটশার্ট",
+"parent": "",
+"img": "assets/img/wb/sweat-1499971856191-1a420a42b498.webp",
+"cover": "assets/img/wb/sweat-1774413511106-f8da577d4eaf.webp",
+"sort": 2
+},
+{
+"slug": "sweatshirt-classic",
+"name": "Sweatshirt",
+"bn": "সোয়েটশার্ট",
+"parent": "sweatshirt",
+"img": "assets/img/wb/sweat-1514353456378-94e73f7204b5.webp",
+"sort": 1
+},
+{
+"slug": "premium-sweatshirt",
+"name": "Premium Sweatshirt",
+"bn": "প্রিমিয়াম সোয়েটার",
+"parent": "sweatshirt",
+"img": "assets/img/wb/sweat-1597143720583-bbbf44a6677d.webp",
+"sort": 2
+},
+{
+"slug": "t-shirt",
+"name": "T-Shirt",
+"bn": "টি-শার্ট",
+"parent": "",
+"img": "assets/img/wb/tee-1782822940008-1d8ae6b49ea6.webp",
+"cover": "assets/img/wb/tee-1783715209389-b8749dcd6777.webp",
+"sort": 3
+},
+{
+"slug": "drop-shoulder",
+"name": "Drop Shoulder",
+"bn": "ড্রপ শোল্ডার",
+"parent": "t-shirt",
+"img": "assets/img/wb/tee-1593278641722-49b1047ede21.webp",
+"sort": 1
+},
+{
+"slug": "basic-tee",
+"name": "Basic Tee",
+"bn": "বেসিক টি-শার্ট",
+"parent": "t-shirt",
+"img": "assets/img/wb/tee-1521572163474-6864f9cf17ab.webp",
+"sort": 2
+},
+{
+"slug": "polo",
+"name": "Polo Shirt",
+"bn": "পোলো শার্ট",
+"parent": "t-shirt",
+"img": "assets/img/wb/polo-1625910513399-c9fcba54338c.webp",
+"sort": 3
+},
+{
+"slug": "trousers-joggers",
+"name": "Trousers & Joggers",
+"bn": "ট্রাউজার ও জগার",
+"parent": "",
+"img": "assets/img/wb/pants-1584864783592-f1d6d4fcd1d0.webp",
+"cover": "assets/img/wb/pants-1552904219-f4b87efe8792.webp",
+"sort": 4
+},
+{
+"slug": "joggers",
+"name": "Joggers",
+"bn": "জগার",
+"parent": "trousers-joggers",
+"img": "assets/img/wb/pants-1552902875-9ac1f9fe0c07.webp",
+"sort": 1
+},
+{
+"slug": "trousers",
+"name": "Trousers",
+"bn": "ট্রাউজার",
+"parent": "trousers-joggers",
+"img": "assets/img/wb/pants-1584865288642-42078afe6942.webp",
+"sort": 2
+},
+{
+"slug": "jeans",
+"name": "Jeans",
+"bn": "জিন্স",
+"parent": "",
+"img": "assets/img/wb/jeans-1617114919297-3c8ddb01f599.webp",
+"cover": "assets/img/wb/jeans-1781489675985-1a7057f6afa9.webp",
+"sort": 5
+},
+{
+"slug": "slim-jeans",
+"name": "Slim Fit Jeans",
+"bn": "স্লিম ফিট জিন্স",
+"parent": "jeans",
+"img": "assets/img/wb/jeans-1714143136372-ddaf8b606da7.webp",
+"sort": 1
+},
+{
+"slug": "straight-jeans",
+"name": "Straight & Relaxed",
+"bn": "স্ট্রেইট ও রিল্যাক্সড",
+"parent": "jeans",
+"img": "assets/img/wb/jeans-1602293589930-45aad59ba3ab.webp",
+"sort": 2
+},
+{
+"slug": "panjabi",
+"name": "Panjabi",
+"bn": "পাঞ্জাবি",
+"parent": "",
+"img": "assets/img/wb/panjabi-1770359993283-a2c2f386584e.webp",
+"cover": "assets/img/wb/panjabi-1657367144068-935d1d9e5e15.webp",
+"sort": 6
+},
+{
+"slug": "premium-panjabi",
+"name": "Premium Panjabi",
+"bn": "প্রিমিয়াম পাঞ্জাবি",
+"parent": "panjabi",
+"img": "assets/img/wb/panjabi-1628250521470-28c1fc54616c.webp",
+"sort": 1
+},
+{
+"slug": "casual-panjabi",
+"name": "Casual Panjabi",
+"bn": "ক্যাজুয়াল পাঞ্জাবি",
+"parent": "panjabi",
+"img": "assets/img/wb/panjabi-1683105653852-25028a53a3e4.webp",
+"sort": 2
+},
+{
+"slug": "jerseys",
+"name": "Jerseys",
+"bn": "জার্সি",
+"parent": "",
+"img": "assets/img/wb/jersey-1768854318260-f69ab6fc11e7.webp",
+"cover": "assets/img/wb/jersey-1784294660663-2695c1a05dd6.webp",
+"sort": 7
+},
+{
+"slug": "club-jersey",
+"name": "Club Jersey",
+"bn": "ক্লাব জার্সি",
+"parent": "jerseys",
+"img": "assets/img/wb/jersey-1577212017184-80cc0da11082.webp",
+"sort": 1
+},
+{
+"slug": "country-jersey",
+"name": "Country Jersey",
+"bn": "দেশের জার্সি",
+"parent": "jerseys",
+"img": "assets/img/wb/jersey-1552066379-e7bfd22155c5.webp",
+"sort": 2
+},
+{
+"slug": "women",
+"name": "Women",
+"bn": "মেয়েদের",
+"parent": "",
+"img": "assets/img/wb/women-1633292750937-120a94f5c2bb.webp",
+"cover": "assets/img/wb/women-1779676086590-b003acb94c7b.webp",
+"sort": 8
+},
+{
+"slug": "women-hoodie",
+"name": "Hoodie & Sweatshirt",
+"bn": "হুডি ও সোয়েটশার্ট",
+"parent": "women",
+"img": "assets/img/wb/women-1516195851888-6f1a981a862e.webp",
+"sort": 1
+},
+{
+"slug": "women-tops",
+"name": "Tops & Tees",
+"bn": "টপস ও টি-শার্ট",
+"parent": "women",
+"img": "assets/img/wb/women-1503342217505-b0a15ec3261c.webp",
+"sort": 2
+},
+{
+"slug": "coord-sets",
+"name": "Co-ord Sets",
+"bn": "কো-অর্ড সেট",
+"parent": "women",
+"img": "assets/img/wb/women-1759229874786-6d0cc75d95be.webp",
+"sort": 3
+},
+{
+"slug": "accessories",
+"name": "Accessories",
+"bn": "সানগ্লাস ও ক্যাপ",
+"parent": "",
+"img": "assets/img/wb/acc-1629033319717-357446bf7db3.webp",
+"cover": "assets/img/wb/acc-1592245734204-6561336cbc6f.webp",
+"sort": 9
+},
+{
+"slug": "sunglasses",
+"name": "Sunglasses",
+"bn": "সানগ্লাস",
+"parent": "accessories",
+"img": "assets/img/wb/acc-1572635196237-14b3f281503f.webp",
+"sort": 1
+},
+{
+"slug": "caps",
+"name": "Caps",
+"bn": "ক্যাপ",
+"parent": "accessories",
+"img": "assets/img/wb/acc-1521369909029-2afed882baee.webp",
+"sort": 2
+}
+],
+"products": [
+{
+"cat": "premium-hoodie",
+"name": "Black Premium Fleece Hoodie",
+"price": 1650,
+"mrp": 1990,
+"imgs": [
+"assets/img/wb/hoodie-1656339504243-2df4c5ebf1c0.webp"
+],
+"img": "assets/img/wb/hoodie-1656339504243-2df4c5ebf1c0.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-hoodie",
+"name": "Jet Black Pullover Hoodie",
+"price": 1550,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/hoodie-1673092147872-5ddb03194341.webp"
+],
+"img": "assets/img/wb/hoodie-1673092147872-5ddb03194341.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-hoodie",
+"name": "Charcoal Everyday Hoodie",
+"price": 1490,
+"mrp": 1790,
+"imgs": [
+"assets/img/wb/hoodie-1677538537484-324385aff147.webp"
+],
+"img": "assets/img/wb/hoodie-1677538537484-324385aff147.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-hoodie",
+"name": "Cloud Grey Premium Hoodie",
+"price": 1690,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/hoodie-1688111421205-a0a85415b224.webp"
+],
+"img": "assets/img/wb/hoodie-1688111421205-a0a85415b224.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-hoodie",
+"name": "Blue Graphic Hoodie",
+"price": 1650,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/hoodie-1728394604722-c1007e3edf09.webp"
+],
+"img": "assets/img/wb/hoodie-1728394604722-c1007e3edf09.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-hoodie",
+"name": "Mocha Brown Hoodie",
+"price": 1550,
+"mrp": 1850,
+"imgs": [
+"assets/img/wb/hoodie-1578768079052-aa76e52ff62e.webp"
+],
+"img": "assets/img/wb/hoodie-1578768079052-aa76e52ff62e.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-hoodie",
+"name": "White Brushed Fleece Hoodie",
+"price": 1490,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/hoodie-1620799140188-3b2a02fd9a77.webp"
+],
+"img": "assets/img/wb/hoodie-1620799140188-3b2a02fd9a77.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "zip-hoodie",
+"name": "Grey Zip-Up Hoodie",
+"price": 1750,
+"mrp": 2150,
+"imgs": [
+"assets/img/wb/hoodie-1564858775545-e2d21c3ceee0.webp"
+],
+"img": "assets/img/wb/hoodie-1564858775545-e2d21c3ceee0.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "zip-hoodie",
+"name": "Cream Zip Hoodie Set",
+"price": 2450,
+"mrp": 2950,
+"imgs": [
+"assets/img/wb/hoodie-1647771746277-eac927afab2c.webp",
+"assets/img/wb/hoodie-1647771746351-7235cf9df865.webp"
+],
+"img": "assets/img/wb/hoodie-1647771746277-eac927afab2c.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "zip-hoodie",
+"name": "Black Graffiti Zip Hoodie Set",
+"price": 2650,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/hoodie-1732475530118-0db47f851736.webp"
+],
+"img": "assets/img/wb/hoodie-1732475530118-0db47f851736.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "zip-hoodie",
+"name": "Navy Varsity Zip Hoodie",
+"price": 1790,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/hoodie-1512168245706-6596624d2774.webp"
+],
+"img": "assets/img/wb/hoodie-1512168245706-6596624d2774.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "oversized-hoodie",
+"name": "Deep Teal Oversized Hoodie",
+"price": 1790,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/hoodie-1579572331145-5e53b299c64e.webp"
+],
+"img": "assets/img/wb/hoodie-1579572331145-5e53b299c64e.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "oversized-hoodie",
+"name": "White Street Print Hoodie",
+"price": 1850,
+"mrp": 2250,
+"imgs": [
+"assets/img/wb/hoodie-1764069414641-01244b3222eb.webp",
+"assets/img/wb/hoodie-1764069414760-8dcdd047b445.webp",
+"assets/img/wb/hoodie-1764069415137-756fbca30a17.webp"
+],
+"img": "assets/img/wb/hoodie-1764069414641-01244b3222eb.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "oversized-hoodie",
+"name": "Black Skull Back Print Hoodie",
+"price": 1890,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/hoodie-1639379789831-bbd53e09408d.webp"
+],
+"img": "assets/img/wb/hoodie-1639379789831-bbd53e09408d.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "oversized-hoodie",
+"name": "Navy Mountain Back Print Hoodie",
+"price": 1790,
+"mrp": 2190,
+"imgs": [
+"assets/img/wb/hoodie-1729780922545-8e940500c172.webp"
+],
+"img": "assets/img/wb/hoodie-1729780922545-8e940500c172.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "oversized-hoodie",
+"name": "Mustard Back Print Hoodie",
+"price": 1850,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/hoodie-1609873814058-a8928924184a.webp"
+],
+"img": "assets/img/wb/hoodie-1609873814058-a8928924184a.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "oversized-hoodie",
+"name": "Ivory Oversized Hoodie",
+"price": 1750,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/hoodie-1761792579442-bd9eb607c62f.webp"
+],
+"img": "assets/img/wb/hoodie-1761792579442-bd9eb607c62f.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "oversized-hoodie",
+"name": "Black Art Print Hoodie",
+"price": 1690,
+"mrp": 1990,
+"imgs": [
+"assets/img/wb/hoodie-1773848091881-7a8cac58b8aa.webp"
+],
+"img": "assets/img/wb/hoodie-1773848091881-7a8cac58b8aa.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "oversized-hoodie",
+"name": "Black Slogan Hoodie",
+"price": 1650,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/hoodie-1680292783974-a9a336c10366.webp"
+],
+"img": "assets/img/wb/hoodie-1680292783974-a9a336c10366.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket.",
+"desc": "Thick premium fleece, soft brushed inside, ribbed cuffs and a roomy pocket. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sweatshirt-classic",
+"name": "Wine Red Crew Sweatshirt",
+"price": 1290,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/sweat-1514353456378-94e73f7204b5.webp"
+],
+"img": "assets/img/wb/sweat-1514353456378-94e73f7204b5.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sweatshirt-classic",
+"name": "Charcoal Long Sleeve Sweatshirt",
+"price": 1190,
+"mrp": 1450,
+"imgs": [
+"assets/img/wb/sweat-1614495039268-aa9a80429b66.webp"
+],
+"img": "assets/img/wb/sweat-1614495039268-aa9a80429b66.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sweatshirt-classic",
+"name": "Black Chest Print Sweatshirt",
+"price": 1350,
+"mrp": 1590,
+"imgs": [
+"assets/img/wb/sweat-1614975059251-992f11792b9f.webp"
+],
+"img": "assets/img/wb/sweat-1614975059251-992f11792b9f.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sweatshirt-classic",
+"name": "Black Minimal Sweatshirt",
+"price": 1250,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/sweat-1618354691551-44de113f0164.webp"
+],
+"img": "assets/img/wb/sweat-1618354691551-44de113f0164.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sweatshirt-classic",
+"name": "White Classic Sweatshirt",
+"price": 1190,
+"mrp": 1450,
+"imgs": [
+"assets/img/wb/sweat-1620799140408-edc6dcb6d633.webp"
+],
+"img": "assets/img/wb/sweat-1620799140408-edc6dcb6d633.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sweatshirt-classic",
+"name": "Ice Blue Crew Sweatshirt",
+"price": 1290,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/sweat-1714023498660-e4c470b285b7.webp",
+"assets/img/wb/sweat-1714023498720-ccb2fdaa6a7d.webp"
+],
+"img": "assets/img/wb/sweat-1714023498660-e4c470b285b7.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sweatshirt-classic",
+"name": "Sunflower Yellow Sweatshirt",
+"price": 1390,
+"mrp": 1690,
+"imgs": [
+"assets/img/wb/sweat-1774128089568-ba8f09b92abe.webp",
+"assets/img/wb/sweat-1774128089578-62b9454c0697.webp"
+],
+"img": "assets/img/wb/sweat-1774128089568-ba8f09b92abe.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sweatshirt-classic",
+"name": "Cream Graphic Sweatshirt",
+"price": 1350,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/sweat-1758225709145-efc63f1706a1.webp"
+],
+"img": "assets/img/wb/sweat-1758225709145-efc63f1706a1.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-sweatshirt",
+"name": "Striped Knit Sweater",
+"price": 1890,
+"mrp": 2290,
+"imgs": [
+"assets/img/wb/sweat-1597143720583-bbbf44a6677d.webp"
+],
+"img": "assets/img/wb/sweat-1597143720583-bbbf44a6677d.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-sweatshirt",
+"name": "Plum V-Neck Sweater",
+"price": 1790,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/sweat-1599032909736-0155c1d43a6c.webp"
+],
+"img": "assets/img/wb/sweat-1599032909736-0155c1d43a6c.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-sweatshirt",
+"name": "Rust Turtleneck Sweater",
+"price": 1990,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/sweat-1608975321561-176c1b187d24.webp"
+],
+"img": "assets/img/wb/sweat-1608975321561-176c1b187d24.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-sweatshirt",
+"name": "Maroon Turtleneck Sweater",
+"price": 1950,
+"mrp": 2350,
+"imgs": [
+"assets/img/wb/sweat-1642886512785-b5fee9faad7f.webp",
+"assets/img/wb/sweat-1642886512884-529c2fa16aa9.webp"
+],
+"img": "assets/img/wb/sweat-1642886512785-b5fee9faad7f.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-sweatshirt",
+"name": "Navy Button Cardigan",
+"price": 2190,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/sweat-1642886513133-cdbee2639272.webp"
+],
+"img": "assets/img/wb/sweat-1642886513133-cdbee2639272.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-sweatshirt",
+"name": "Brown Fine Knit Sweater",
+"price": 1690,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/sweat-1607160199580-1b0c9b736b66.webp"
+],
+"img": "assets/img/wb/sweat-1607160199580-1b0c9b736b66.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk.",
+"desc": "Soft cotton blend with a clean crew neck and ribbed hem. Warm without bulk. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "drop-shoulder",
+"name": "White Street Drop Shoulder Tee",
+"price": 790,
+"mrp": 990,
+"imgs": [
+"assets/img/wb/tee-1593278641722-49b1047ede21.webp"
+],
+"img": "assets/img/wb/tee-1593278641722-49b1047ede21.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "drop-shoulder",
+"name": "Black Logo Drop Shoulder Tee",
+"price": 850,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/tee-1618453292459-53424b66bb6a.webp"
+],
+"img": "assets/img/wb/tee-1618453292459-53424b66bb6a.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "drop-shoulder",
+"name": "White Back Print Drop Tee",
+"price": 890,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/tee-1627225793904-a2f900a6e4cf.webp"
+],
+"img": "assets/img/wb/tee-1627225793904-a2f900a6e4cf.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "drop-shoulder",
+"name": "Grey Graphic Back Print Tee",
+"price": 890,
+"mrp": 1090,
+"imgs": [
+"assets/img/wb/tee-1636047250452-6772f6144b3d.webp"
+],
+"img": "assets/img/wb/tee-1636047250452-6772f6144b3d.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "drop-shoulder",
+"name": "Tie-Dye Drop Shoulder Tee",
+"price": 950,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/tee-1780565595413-16c7bc95af74.webp"
+],
+"img": "assets/img/wb/tee-1780565595413-16c7bc95af74.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "drop-shoulder",
+"name": "Vintage Graphic Tee",
+"price": 950,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/tee-1787682912838-4d0edf47cfbe.webp"
+],
+"img": "assets/img/wb/tee-1787682912838-4d0edf47cfbe.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "drop-shoulder",
+"name": "Light Grey Oversized Tee",
+"price": 750,
+"mrp": 890,
+"imgs": [
+"assets/img/wb/tee-1622445275463-afa2ab738c34.webp"
+],
+"img": "assets/img/wb/tee-1622445275463-afa2ab738c34.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "basic-tee",
+"name": "Classic White Crew Tee",
+"price": 550,
+"mrp": 690,
+"imgs": [
+"assets/img/wb/tee-1521572163474-6864f9cf17ab.webp"
+],
+"img": "assets/img/wb/tee-1521572163474-6864f9cf17ab.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "basic-tee",
+"name": "White Mini Logo Tee",
+"price": 590,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/tee-1574180566232-aaad1b5b8450.webp"
+],
+"img": "assets/img/wb/tee-1574180566232-aaad1b5b8450.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "basic-tee",
+"name": "Black Print Tee",
+"price": 650,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/tee-1583743814966-8936f5b7be1a.webp"
+],
+"img": "assets/img/wb/tee-1583743814966-8936f5b7be1a.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "basic-tee",
+"name": "Black Badge Tee",
+"price": 650,
+"mrp": 790,
+"imgs": [
+"assets/img/wb/tee-1618354691373-d851c5c3a990.webp"
+],
+"img": "assets/img/wb/tee-1618354691373-d851c5c3a990.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "basic-tee",
+"name": "White Typography Tee",
+"price": 690,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/tee-1627225924765-552d49cf47ad.webp"
+],
+"img": "assets/img/wb/tee-1627225924765-552d49cf47ad.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "basic-tee",
+"name": "Pure White Cotton Tee",
+"price": 520,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/tee-1778671394516-8270eac13c42.webp"
+],
+"img": "assets/img/wb/tee-1778671394516-8270eac13c42.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "basic-tee",
+"name": "Black & Mint Tee Combo",
+"price": 990,
+"mrp": 1200,
+"imgs": [
+"assets/img/wb/tee-1759572095384-1a7e646d0d4f.webp",
+"assets/img/wb/tee-1759572095317-3a96f9a98e2b.webp"
+],
+"img": "assets/img/wb/tee-1759572095384-1a7e646d0d4f.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "basic-tee",
+"name": "3 Pack Essential Tees",
+"price": 1450,
+"mrp": 1750,
+"imgs": [
+"assets/img/wb/tee-1716951735063-3d60c2c288e4.webp"
+],
+"img": "assets/img/wb/tee-1716951735063-3d60c2c288e4.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "basic-tee",
+"name": "Sky Blue Basic Tee",
+"price": 520,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/tee-1564584217132-2271feaeb3c5.webp"
+],
+"img": "assets/img/wb/tee-1564584217132-2271feaeb3c5.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit.",
+"desc": "Breathable combed cotton, pre-shrunk and colour-fast. Easy everyday fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "polo",
+"name": "Black Classic Polo",
+"price": 950,
+"mrp": 1190,
+"imgs": [
+"assets/img/wb/polo-1625910513399-c9fcba54338c.webp",
+"assets/img/wb/polo-1625910513520-bed0389ce32f.webp"
+],
+"img": "assets/img/wb/polo-1625910513399-c9fcba54338c.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends.",
+"desc": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "polo",
+"name": "Pastel Polo Combo",
+"price": 1450,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/polo-1586363104862-3a5e2ab60d99.webp"
+],
+"img": "assets/img/wb/polo-1586363104862-3a5e2ab60d99.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends.",
+"desc": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "polo",
+"name": "White Pique Polo",
+"price": 890,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/polo-1671438118097-479e63198629.webp"
+],
+"img": "assets/img/wb/polo-1671438118097-479e63198629.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends.",
+"desc": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "polo",
+"name": "Polo 4 Pack",
+"price": 2990,
+"mrp": 3490,
+"imgs": [
+"assets/img/wb/polo-1714317438040-0e8584215699.webp"
+],
+"img": "assets/img/wb/polo-1714317438040-0e8584215699.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends.",
+"desc": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "polo",
+"name": "Blue Tipped Polo",
+"price": 990,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/polo-1720514496161-914011a9ee02.webp"
+],
+"img": "assets/img/wb/polo-1720514496161-914011a9ee02.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends.",
+"desc": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "polo",
+"name": "Navy Printed Polo",
+"price": 1050,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/polo-1720514496268-44bb31c03815.webp"
+],
+"img": "assets/img/wb/polo-1720514496268-44bb31c03815.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends.",
+"desc": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "polo",
+"name": "Camel Knit Polo",
+"price": 1150,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/polo-1761956255550-e1d6d12e94be.webp"
+],
+"img": "assets/img/wb/polo-1761956255550-e1d6d12e94be.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends.",
+"desc": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "polo",
+"name": "Navy Office Polo",
+"price": 950,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/polo-1770058428104-9dab343b7ccc.webp"
+],
+"img": "assets/img/wb/polo-1770058428104-9dab343b7ccc.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends.",
+"desc": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "polo",
+"name": "Lilac Slim Polo",
+"price": 890,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/polo-1775816364124-b305f2b06ce7.webp"
+],
+"img": "assets/img/wb/polo-1775816364124-b305f2b06ce7.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends.",
+"desc": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "polo",
+"name": "Pink Stripe Polo",
+"price": 950,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/polo-1788380944948-f5fe4a3b3a13.webp"
+],
+"img": "assets/img/wb/polo-1788380944948-f5fe4a3b3a13.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends.",
+"desc": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "polo",
+"name": "Brown Knit Polo",
+"price": 1150,
+"mrp": 1350,
+"imgs": [
+"assets/img/wb/polo-1788380945240-6a630ade7d2e.webp"
+],
+"img": "assets/img/wb/polo-1788380945240-6a630ade7d2e.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends.",
+"desc": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "polo",
+"name": "Black Fitted Polo",
+"price": 990,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/polo-1791573391881-98b6b072e7ff.webp"
+],
+"img": "assets/img/wb/polo-1791573391881-98b6b072e7ff.webp",
+"colors": "",
+"sizes": "S, M, L, XL, XXL",
+"short": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends.",
+"desc": "Soft pique cotton with a neat collar. Smart enough for office, easy for weekends. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "joggers",
+"name": "Black Cargo Joggers",
+"price": 1350,
+"mrp": 1590,
+"imgs": [
+"assets/img/wb/pants-1552902875-9ac1f9fe0c07.webp"
+],
+"img": "assets/img/wb/pants-1552902875-9ac1f9fe0c07.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Comfortable stretch fabric with a tapered fit that keeps its shape.",
+"desc": "Comfortable stretch fabric with a tapered fit that keeps its shape. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "joggers",
+"name": "Black Stripe Track Pants",
+"price": 1290,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/pants-1580906853305-5702e648164e.webp"
+],
+"img": "assets/img/wb/pants-1580906853305-5702e648164e.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Comfortable stretch fabric with a tapered fit that keeps its shape.",
+"desc": "Comfortable stretch fabric with a tapered fit that keeps its shape. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "joggers",
+"name": "Black Side Stripe Joggers",
+"price": 1250,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/pants-1608585617748-d55938680e85.webp"
+],
+"img": "assets/img/wb/pants-1608585617748-d55938680e85.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Comfortable stretch fabric with a tapered fit that keeps its shape.",
+"desc": "Comfortable stretch fabric with a tapered fit that keeps its shape. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "trousers",
+"name": "Black Slim Trousers",
+"price": 1450,
+"mrp": 1750,
+"imgs": [
+"assets/img/wb/pants-1584865288642-42078afe6942.webp"
+],
+"img": "assets/img/wb/pants-1584865288642-42078afe6942.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Comfortable stretch fabric with a tapered fit that keeps its shape.",
+"desc": "Comfortable stretch fabric with a tapered fit that keeps its shape. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "trousers",
+"name": "Khaki Chino Trousers",
+"price": 1390,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/pants-1781106477932-01d43285d2ff.webp",
+"assets/img/wb/pants-1781106478353-e94858f39bdd.webp"
+],
+"img": "assets/img/wb/pants-1781106477932-01d43285d2ff.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Comfortable stretch fabric with a tapered fit that keeps its shape.",
+"desc": "Comfortable stretch fabric with a tapered fit that keeps its shape. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "trousers",
+"name": "Beige Pleated Trousers",
+"price": 1490,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/pants-1789238052416-d6c439162025.webp"
+],
+"img": "assets/img/wb/pants-1789238052416-d6c439162025.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Comfortable stretch fabric with a tapered fit that keeps its shape.",
+"desc": "Comfortable stretch fabric with a tapered fit that keeps its shape. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "slim-jeans",
+"name": "Dark Blue Slim Fit Jeans",
+"price": 1650,
+"mrp": 1990,
+"imgs": [
+"assets/img/wb/jeans-1714143136372-ddaf8b606da7.webp",
+"assets/img/wb/jeans-1714143164072-7646ef5cb24d.webp"
+],
+"img": "assets/img/wb/jeans-1714143136372-ddaf8b606da7.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Quality stretch denim with a modern fit and strong stitching.",
+"desc": "Quality stretch denim with a modern fit and strong stitching. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "slim-jeans",
+"name": "Mid Blue Slim Jeans",
+"price": 1590,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/jeans-1714143136367-7bb68f3f0669.webp"
+],
+"img": "assets/img/wb/jeans-1714143136367-7bb68f3f0669.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Quality stretch denim with a modern fit and strong stitching.",
+"desc": "Quality stretch denim with a modern fit and strong stitching. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "slim-jeans",
+"name": "Black Slim Jeans",
+"price": 1690,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/jeans-1718252540511-e958742e4165.webp"
+],
+"img": "assets/img/wb/jeans-1718252540511-e958742e4165.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Quality stretch denim with a modern fit and strong stitching.",
+"desc": "Quality stretch denim with a modern fit and strong stitching. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "slim-jeans",
+"name": "Indigo Stretch Jeans",
+"price": 1590,
+"mrp": 1890,
+"imgs": [
+"assets/img/wb/jeans-1714143136361-386dae5672e2.webp"
+],
+"img": "assets/img/wb/jeans-1714143136361-386dae5672e2.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Quality stretch denim with a modern fit and strong stitching.",
+"desc": "Quality stretch denim with a modern fit and strong stitching. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "slim-jeans",
+"name": "Classic Denim Combo",
+"price": 2990,
+"mrp": 3490,
+"imgs": [
+"assets/img/wb/jeans-1542272604-787c3835535d.webp"
+],
+"img": "assets/img/wb/jeans-1542272604-787c3835535d.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Quality stretch denim with a modern fit and strong stitching.",
+"desc": "Quality stretch denim with a modern fit and strong stitching. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "straight-jeans",
+"name": "Light Wash Straight Jeans",
+"price": 1690,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/jeans-1602293589930-45aad59ba3ab.webp"
+],
+"img": "assets/img/wb/jeans-1602293589930-45aad59ba3ab.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Quality stretch denim with a modern fit and strong stitching.",
+"desc": "Quality stretch denim with a modern fit and strong stitching. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "straight-jeans",
+"name": "Faded Relaxed Jeans",
+"price": 1750,
+"mrp": 2090,
+"imgs": [
+"assets/img/wb/jeans-1721637222188-fa7bf56ceaf5.webp"
+],
+"img": "assets/img/wb/jeans-1721637222188-fa7bf56ceaf5.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Quality stretch denim with a modern fit and strong stitching.",
+"desc": "Quality stretch denim with a modern fit and strong stitching. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "straight-jeans",
+"name": "Vintage Wash Jeans",
+"price": 1750,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/jeans-1721637286605-ae9be19d681f.webp"
+],
+"img": "assets/img/wb/jeans-1721637286605-ae9be19d681f.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Quality stretch denim with a modern fit and strong stitching.",
+"desc": "Quality stretch denim with a modern fit and strong stitching. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "straight-jeans",
+"name": "Rinse Wash Jeans",
+"price": 1650,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/jeans-1714729382668-7bc3bb261662.webp"
+],
+"img": "assets/img/wb/jeans-1714729382668-7bc3bb261662.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Quality stretch denim with a modern fit and strong stitching.",
+"desc": "Quality stretch denim with a modern fit and strong stitching. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "straight-jeans",
+"name": "Ice Blue Straight Jeans",
+"price": 1590,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/jeans-1637069585336-827b298fe84a.webp"
+],
+"img": "assets/img/wb/jeans-1637069585336-827b298fe84a.webp",
+"colors": "",
+"sizes": "28, 30, 32, 34, 36",
+"short": "Quality stretch denim with a modern fit and strong stitching.",
+"desc": "Quality stretch denim with a modern fit and strong stitching. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-panjabi",
+"name": "Maroon Embroidered Panjabi",
+"price": 2450,
+"mrp": 2950,
+"imgs": [
+"assets/img/wb/panjabi-1628250521470-28c1fc54616c.webp"
+],
+"img": "assets/img/wb/panjabi-1628250521470-28c1fc54616c.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-panjabi",
+"name": "Wine Embroidered Panjabi",
+"price": 2650,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/panjabi-1634843824921-83bb75483c59.webp"
+],
+"img": "assets/img/wb/panjabi-1634843824921-83bb75483c59.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-panjabi",
+"name": "Black Embroidered Panjabi",
+"price": 2850,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/panjabi-1683545929327-83a50bdd1e21.webp"
+],
+"img": "assets/img/wb/panjabi-1683545929327-83a50bdd1e21.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-panjabi",
+"name": "Sky Blue Panjabi with Koti",
+"price": 3450,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/panjabi-1767775498862-d4740ce574ce.webp"
+],
+"img": "assets/img/wb/panjabi-1767775498862-d4740ce574ce.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-panjabi",
+"name": "Blue Embroidered Panjabi",
+"price": 2750,
+"mrp": 3250,
+"imgs": [
+"assets/img/wb/panjabi-1772736243289-872f9ac73cf8.webp"
+],
+"img": "assets/img/wb/panjabi-1772736243289-872f9ac73cf8.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-panjabi",
+"name": "Lilac Panjabi with Koti",
+"price": 3250,
+"mrp": 3850,
+"imgs": [
+"assets/img/wb/panjabi-1774267230662-575d1f4ec1bd.webp"
+],
+"img": "assets/img/wb/panjabi-1774267230662-575d1f4ec1bd.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "premium-panjabi",
+"name": "Bottle Green Panjabi",
+"price": 2350,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/panjabi-1684688635718-9839255b7061.webp"
+],
+"img": "assets/img/wb/panjabi-1684688635718-9839255b7061.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "casual-panjabi",
+"name": "Rust Red Cotton Panjabi",
+"price": 1950,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/panjabi-1683105653852-25028a53a3e4.webp"
+],
+"img": "assets/img/wb/panjabi-1683105653852-25028a53a3e4.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "casual-panjabi",
+"name": "Lemon Cotton Panjabi",
+"price": 1750,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/panjabi-1701365676249-9d7ab5022dec.webp"
+],
+"img": "assets/img/wb/panjabi-1701365676249-9d7ab5022dec.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "casual-panjabi",
+"name": "Mint Check Panjabi",
+"price": 1850,
+"mrp": 2190,
+"imgs": [
+"assets/img/wb/panjabi-1727835523545-70ee992b5763.webp"
+],
+"img": "assets/img/wb/panjabi-1727835523545-70ee992b5763.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "casual-panjabi",
+"name": "Pink Cotton Panjabi",
+"price": 1890,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/panjabi-1727835523550-18478cacefa2.webp"
+],
+"img": "assets/img/wb/panjabi-1727835523550-18478cacefa2.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "casual-panjabi",
+"name": "White Classic Panjabi",
+"price": 1650,
+"mrp": 1990,
+"imgs": [
+"assets/img/wb/panjabi-1774527929685-0372244a6232.webp",
+"assets/img/wb/panjabi-1774527929750-f2f32fbb3b93.webp"
+],
+"img": "assets/img/wb/panjabi-1774527929685-0372244a6232.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "casual-panjabi",
+"name": "Cream Cotton Panjabi",
+"price": 1790,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/panjabi-1781106784282-decc68f223ee.webp",
+"assets/img/wb/panjabi-1781106785213-ee999c3edf50.webp",
+"assets/img/wb/panjabi-1785612824580-d6201a9ad982.webp"
+],
+"img": "assets/img/wb/panjabi-1781106784282-decc68f223ee.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "casual-panjabi",
+"name": "Ivory Print Panjabi",
+"price": 1850,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/panjabi-1785613589986-0ffdb2880575.webp"
+],
+"img": "assets/img/wb/panjabi-1785613589986-0ffdb2880575.webp",
+"colors": "",
+"sizes": "38, 40, 42, 44, 46",
+"short": "Premium fabric with fine detailing. Made for Eid, weddings and every special day.",
+"desc": "Premium fabric with fine detailing. Made for Eid, weddings and every special day. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "club-jersey",
+"name": "Red Home Club Jersey",
+"price": 1150,
+"mrp": 1350,
+"imgs": [
+"assets/img/wb/jersey-1577212017184-80cc0da11082.webp"
+],
+"img": "assets/img/wb/jersey-1577212017184-80cc0da11082.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Lightweight quick-dry fabric, fan edition with a sharp print.",
+"desc": "Lightweight quick-dry fabric, fan edition with a sharp print. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "club-jersey",
+"name": "Red No.24 Club Jersey",
+"price": 1150,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/jersey-1577212017308-55c4d60d2609.webp"
+],
+"img": "assets/img/wb/jersey-1577212017308-55c4d60d2609.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Lightweight quick-dry fabric, fan edition with a sharp print.",
+"desc": "Lightweight quick-dry fabric, fan edition with a sharp print. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "club-jersey",
+"name": "Black Gold Club Jersey",
+"price": 1150,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/jersey-1689624291789-7b402a15915a.webp"
+],
+"img": "assets/img/wb/jersey-1689624291789-7b402a15915a.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Lightweight quick-dry fabric, fan edition with a sharp print.",
+"desc": "Lightweight quick-dry fabric, fan edition with a sharp print. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "club-jersey",
+"name": "White Green Retro Jersey",
+"price": 1150,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/jersey-1771344164946-61fa9e4d0212.webp"
+],
+"img": "assets/img/wb/jersey-1771344164946-61fa9e4d0212.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Lightweight quick-dry fabric, fan edition with a sharp print.",
+"desc": "Lightweight quick-dry fabric, fan edition with a sharp print. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "club-jersey",
+"name": "Black White Pattern Jersey",
+"price": 1150,
+"mrp": 1350,
+"imgs": [
+"assets/img/wb/jersey-1616124619460-ff4ed8f4683c.webp"
+],
+"img": "assets/img/wb/jersey-1616124619460-ff4ed8f4683c.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Lightweight quick-dry fabric, fan edition with a sharp print.",
+"desc": "Lightweight quick-dry fabric, fan edition with a sharp print. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "country-jersey",
+"name": "Yellow Home Football Jersey",
+"price": 1150,
+"mrp": 1350,
+"imgs": [
+"assets/img/wb/jersey-1552066379-e7bfd22155c5.webp"
+],
+"img": "assets/img/wb/jersey-1552066379-e7bfd22155c5.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Lightweight quick-dry fabric, fan edition with a sharp print.",
+"desc": "Lightweight quick-dry fabric, fan edition with a sharp print. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "country-jersey",
+"name": "Yellow Pattern Jersey",
+"price": 1150,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/jersey-1763656812756-3539efd3e301.webp"
+],
+"img": "assets/img/wb/jersey-1763656812756-3539efd3e301.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Lightweight quick-dry fabric, fan edition with a sharp print.",
+"desc": "Lightweight quick-dry fabric, fan edition with a sharp print. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "country-jersey",
+"name": "White Training Jersey",
+"price": 1150,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/jersey-1548376111-8b07febd313b.webp"
+],
+"img": "assets/img/wb/jersey-1548376111-8b07febd313b.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Lightweight quick-dry fabric, fan edition with a sharp print.",
+"desc": "Lightweight quick-dry fabric, fan edition with a sharp print. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-hoodie",
+"name": "Blush Pink Oversized Hoodie",
+"price": 1650,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1516195851888-6f1a981a862e.webp"
+],
+"img": "assets/img/wb/women-1516195851888-6f1a981a862e.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-hoodie",
+"name": "White Women Hoodie",
+"price": 1590,
+"mrp": 1890,
+"imgs": [
+"assets/img/wb/women-1526476148966-98bd039463ea.webp"
+],
+"img": "assets/img/wb/women-1526476148966-98bd039463ea.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-hoodie",
+"name": "Neon Lime Hoodie",
+"price": 1690,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1547069553-12f23c839aaa.webp"
+],
+"img": "assets/img/wb/women-1547069553-12f23c839aaa.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-hoodie",
+"name": "Pink Hooded Sweatshirt",
+"price": 1650,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1565693413579-8ff3fdc1b03b.webp"
+],
+"img": "assets/img/wb/women-1565693413579-8ff3fdc1b03b.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-hoodie",
+"name": "Red Women Hoodie",
+"price": 1590,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1577597759406-0bd867a7c07f.webp"
+],
+"img": "assets/img/wb/women-1577597759406-0bd867a7c07f.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-hoodie",
+"name": "Cream Women Hoodie",
+"price": 1590,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1592485641225-bdbadeaa601e.webp"
+],
+"img": "assets/img/wb/women-1592485641225-bdbadeaa601e.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-hoodie",
+"name": "Teal Butterfly Hoodie",
+"price": 1790,
+"mrp": 2190,
+"imgs": [
+"assets/img/wb/women-1685354218016-3899c9ef79ad.webp",
+"assets/img/wb/women-1685354218056-cb10c98b8c88.webp"
+],
+"img": "assets/img/wb/women-1685354218016-3899c9ef79ad.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-hoodie",
+"name": "Lavender Hoodie",
+"price": 1590,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1601396344868-31e008cd6e7c.webp"
+],
+"img": "assets/img/wb/women-1601396344868-31e008cd6e7c.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-hoodie",
+"name": "Orange Crew Sweatshirt",
+"price": 1390,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1578587018452-892bacefd3f2.webp"
+],
+"img": "assets/img/wb/women-1578587018452-892bacefd3f2.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-hoodie",
+"name": "Navy Women Sweatshirt",
+"price": 1390,
+"mrp": 1690,
+"imgs": [
+"assets/img/wb/women-1781935108662-9299bfb751bb.webp"
+],
+"img": "assets/img/wb/women-1781935108662-9299bfb751bb.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-hoodie",
+"name": "Yellow Half-Zip Top",
+"price": 1490,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1785354986029-aad4890ec9b5.webp",
+"assets/img/wb/women-1785354986088-acd3f3147a6c.webp"
+],
+"img": "assets/img/wb/women-1785354986029-aad4890ec9b5.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-tops",
+"name": "Black Graphic Tee",
+"price": 650,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1503342217505-b0a15ec3261c.webp"
+],
+"img": "assets/img/wb/women-1503342217505-b0a15ec3261c.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-tops",
+"name": "Red Slogan Tee",
+"price": 690,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1551799517-eb8f03cb5e6a.webp"
+],
+"img": "assets/img/wb/women-1551799517-eb8f03cb5e6a.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-tops",
+"name": "White Print Tee",
+"price": 650,
+"mrp": 790,
+"imgs": [
+"assets/img/wb/women-1554568218-0f1715e72254.webp"
+],
+"img": "assets/img/wb/women-1554568218-0f1715e72254.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-tops",
+"name": "Black Women Tee",
+"price": 590,
+"mrp": 750,
+"imgs": [
+"assets/img/wb/women-1583744946564-b52ac1c389c8.webp",
+"assets/img/wb/women-1583744999783-efe9dc5eac91.webp"
+],
+"img": "assets/img/wb/women-1583744946564-b52ac1c389c8.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-tops",
+"name": "White Oversized Tee",
+"price": 750,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1616006897093-5e4635c0de35.webp"
+],
+"img": "assets/img/wb/women-1616006897093-5e4635c0de35.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-tops",
+"name": "White Long Tee",
+"price": 690,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1789110520587-73ddefb5941d.webp"
+],
+"img": "assets/img/wb/women-1789110520587-73ddefb5941d.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "women-tops",
+"name": "Pink Print Tee",
+"price": 690,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1775234576241-54cbf57ffd74.webp"
+],
+"img": "assets/img/wb/women-1775234576241-54cbf57ffd74.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "coord-sets",
+"name": "Grey Lounge Set",
+"price": 2450,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/women-1759229874786-6d0cc75d95be.webp"
+],
+"img": "assets/img/wb/women-1759229874786-6d0cc75d95be.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "coord-sets",
+"name": "White Hoodie & Shorts Set",
+"price": 2250,
+"mrp": 2650,
+"imgs": [
+"assets/img/wb/women-1663573688938-2b3e7ea2ab33.webp"
+],
+"img": "assets/img/wb/women-1663573688938-2b3e7ea2ab33.webp",
+"colors": "",
+"sizes": "S, M, L, XL",
+"short": "Soft, comfy fabric with a relaxed modern fit.",
+"desc": "Soft, comfy fabric with a relaxed modern fit. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sunglasses",
+"name": "Black Wayfarer Sunglasses",
+"price": 850,
+"mrp": 1150,
+"imgs": [
+"assets/img/wb/acc-1572635196237-14b3f281503f.webp"
+],
+"img": "assets/img/wb/acc-1572635196237-14b3f281503f.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sunglasses",
+"name": "Gold Round Sunglasses",
+"price": 950,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/acc-1511499767150-a48a237f0083.webp"
+],
+"img": "assets/img/wb/acc-1511499767150-a48a237f0083.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sunglasses",
+"name": "Clubmaster Sunglasses",
+"price": 890,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/acc-1584036553516-bf83210aa16c.webp"
+],
+"img": "assets/img/wb/acc-1584036553516-bf83210aa16c.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sunglasses",
+"name": "Gold Aviator Sunglasses",
+"price": 990,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/acc-1589642380614-4a8c2147b857.webp"
+],
+"img": "assets/img/wb/acc-1589642380614-4a8c2147b857.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sunglasses",
+"name": "Black Sport Sunglasses",
+"price": 850,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/acc-1610136649349-0f646f318053.webp"
+],
+"img": "assets/img/wb/acc-1610136649349-0f646f318053.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sunglasses",
+"name": "Navy Square Sunglasses",
+"price": 790,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/acc-1653038282189-803202722a05.webp"
+],
+"img": "assets/img/wb/acc-1653038282189-803202722a05.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sunglasses",
+"name": "Brown Gradient Aviator",
+"price": 1050,
+"mrp": 1290,
+"imgs": [
+"assets/img/wb/acc-1759227922040-0ca4d3cbe42e.webp"
+],
+"img": "assets/img/wb/acc-1759227922040-0ca4d3cbe42e.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sunglasses",
+"name": "Rose Cat Eye Sunglasses",
+"price": 890,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/acc-1508296695146-257a814070b4.webp"
+],
+"img": "assets/img/wb/acc-1508296695146-257a814070b4.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "sunglasses",
+"name": "Tortoise Sunglasses",
+"price": 890,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/acc-1785672021160-29cccd65500d.webp"
+],
+"img": "assets/img/wb/acc-1785672021160-29cccd65500d.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "caps",
+"name": "Washed Grey Cap",
+"price": 450,
+"mrp": 590,
+"imgs": [
+"assets/img/wb/acc-1521369909029-2afed882baee.webp"
+],
+"img": "assets/img/wb/acc-1521369909029-2afed882baee.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "caps",
+"name": "White Trucker Cap",
+"price": 450,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/acc-1588850561407-ed78c282e89b.webp"
+],
+"img": "assets/img/wb/acc-1588850561407-ed78c282e89b.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "caps",
+"name": "Yellow Baseball Cap",
+"price": 420,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/acc-1645266729222-17cd32e06fd0.webp"
+],
+"img": "assets/img/wb/acc-1645266729222-17cd32e06fd0.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "caps",
+"name": "White Snapback Cap",
+"price": 490,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/acc-1691256676359-20e5c6d4bc92.webp"
+],
+"img": "assets/img/wb/acc-1691256676359-20e5c6d4bc92.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "caps",
+"name": "Rust Patch Cap",
+"price": 490,
+"mrp": 0,
+"imgs": [
+"assets/img/wb/acc-1560774358-d727658f457c.webp"
+],
+"img": "assets/img/wb/acc-1560774358-d727658f457c.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+},
+{
+"cat": "caps",
+"name": "Pastel Cap Combo",
+"price": 790,
+"mrp": 990,
+"imgs": [
+"assets/img/wb/acc-1777455163879-92852416eb36.webp"
+],
+"img": "assets/img/wb/acc-1777455163879-92852416eb36.webp",
+"colors": "",
+"sizes": "",
+"short": "Everyday accessory to finish your look.",
+"desc": "Everyday accessory to finish your look. Cash on delivery all over Bangladesh. Easy exchange within 7 days."
+}
+],
+"slides": [
+{
+"type": "hero",
+"image": "assets/img/wb/edit-1539042380473-e548736ea2c4.webp",
+"small": "Winter 2026",
+"big": "NEW SEASON DROP",
+"sub": "Fresh hoodies, sweatshirts and tees just landed",
+"btn": "Shop new arrivals",
+"link": "shop?sort=new"
+},
+{
+"type": "hero",
+"image": "assets/img/wb/hoodie-1685328403732-64be6bb9d112.webp",
+"small": "Stay warm",
+"big": "PREMIUM HOODIES",
+"sub": "Thick fleece, clean fit, built for cold days",
+"btn": "Shop hoodies",
+"link": "shop?dept=hoodie"
+},
+{
+"type": "hero",
+"image": "assets/img/wb/panjabi-1744551358303-46edae8b374b.webp",
+"small": "Eid & Festive",
+"big": "PANJABI COLLECTION",
+"sub": "Premium fabric with fine embroidery",
+"btn": "Shop panjabi",
+"link": "shop?dept=panjabi"
+},
+{
+"type": "hero",
+"image": "assets/img/wb/edit-1519831296458-9341fc9d2b18.webp",
+"small": "New Season",
+"big": "EVERYDAY ESSENTIALS",
+"sub": "Tees, polos and trousers you will wear every day",
+"btn": "Shop t-shirts",
+"link": "shop?dept=t-shirt"
+},
+{
+"type": "hero",
+"image": "assets/img/wb/women-1779676086744-a83b1f0e00bd.webp",
+"small": "For Her",
+"big": "WOMEN’S COLLECTION",
+"sub": "Hoodies, tees and co-ord sets",
+"btn": "Shop women",
+"link": "shop?dept=women"
+},
+{
+"type": "banner",
+"image": "assets/img/wb/edit-1635913906376-53130718255a.webp",
+"small": "Weekend edit",
+"big": "DRESS SHARP",
+"sub": "Smart polos, trousers and sunglasses",
+"btn": "Shop polo shirts",
+"link": "shop?cat=polo"
+},
+{
+"type": "banner",
+"image": "assets/img/wb/jeans-1565084888279-aca607ecce0c.webp",
+"small": "Denim days",
+"big": "FIND YOUR FIT",
+"sub": "Slim, straight and relaxed jeans",
+"btn": "Shop jeans",
+"link": "shop?dept=jeans"
+}
+]
+}
