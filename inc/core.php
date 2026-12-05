@@ -28,6 +28,7 @@ function migrate(PDO $p): void {
     $cc = array_column($p->query("PRAGMA table_info(categories)")->fetchAll(), 'name');
     if (!in_array('cover', $cc, true)) $p->exec("ALTER TABLE categories ADD COLUMN cover TEXT DEFAULT ''");
     if (!in_array('paid', $oc, true)) $p->exec("ALTER TABLE orders ADD COLUMN paid TEXT DEFAULT 'due'");
+    $p->exec("UPDATE settings SET v='' WHERE k='shop_tag' AND v='ওয়েস্টার্নবিডি'");
     $p->exec("CREATE TABLE IF NOT EXISTS attempts (ip TEXT, t INTEGER)");
     $p->exec("CREATE TABLE IF NOT EXISTS subscribers (id INTEGER PRIMARY KEY, contact TEXT UNIQUE, created INTEGER)");
     $n = (int)$p->query("SELECT COUNT(*) FROM settings")->fetchColumn();
@@ -36,7 +37,7 @@ function migrate(PDO $p): void {
 
 function defaults(): array {
     return [
-        'shop_name' => 'WESTERNBD', 'shop_tag' => 'ওয়েস্টার্নবিডি', 'logo' => '', 'favicon' => '',
+        'shop_name' => 'WESTERNBD', 'shop_tag' => '', 'logo' => '', 'favicon' => '',
         'phone' => '01617-806065', 'whatsapp' => '01617806065', 'email' => 'info@westernbd.com',
         'address' => 'Kha-3/Kha, Jagannathpur, Vatara, Dhaka-1229', 'trade_license' => 'TRAD/DNCC/033633/2024',
         'footer_about' => 'WesternBD offers stylish clothing with high quality materials and a clean modern look. Cash on delivery all over Bangladesh.',

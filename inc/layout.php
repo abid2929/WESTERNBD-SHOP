@@ -71,7 +71,7 @@ function pay_badges(): string {
 
 function logo_html(string $cls = 'logo'): string {
     $lg = S('logo');
-    $inner = $lg !== '' ? '<img src="' . e(img($lg)) . '" alt="' . e(S('shop_name')) . '" height="44">' : '<span class="wm"><b class="' . trim(bnc(S('shop_name'))) . '">' . e(S('shop_name')) . '</b><small class="' . trim(bnc(S('shop_tag'))) . '">' . e(S('shop_tag')) . '</small></span>';
+    $inner = $lg !== '' ? '<img src="' . e(img($lg)) . '" alt="' . e(S('shop_name')) . '" height="44">' : '<span class="wm"><b class="' . trim(bnc(S('shop_name'))) . '">' . e(S('shop_name')) . '</b>' . (S('shop_tag') !== '' ? '<small class="' . trim(bnc(S('shop_tag'))) . '">' . e(S('shop_tag')) . '</small>' : '') . '</span>';
     return '<a class="' . $cls . '" href="' . url() . '" aria-label="' . e(S('shop_name')) . ' home">' . $inner . '</a>';
 }
 
