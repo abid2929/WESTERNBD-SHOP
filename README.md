@@ -13,4 +13,4 @@ New website for **WesternBD** (westernbd.com): hoodies, sweatshirts, T-shirts, t
 On a fresh install from this repository the admin page asks you to set a password the first time.
 
 ---
-Designed & developed by **Abid Islam** · **Boostnix Media**
+Designed & developed by **Abid Islam**
